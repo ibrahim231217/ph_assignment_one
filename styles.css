@@ -1,0 +1,165 @@
+* {
+     margin: 0;
+    padding: 0;
+    /* box-sizing: border-box;background: #d38f8f;  */
+    font-family: "Inter", sans-serif;
+}
+
+
+.inter  {
+  font-family: "Inter", sans-serif;
+}
+
+
+
+
+.btn-primary {
+    background-color: #30B868;
+    border: none;
+    padding: 12px 16px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+}
+
+.btn-secondary  {
+    background-color: transparent;
+    border: 1px solid;
+    padding: 12px 16px;
+    border-radius: 4px;
+    /* font-size: 16px; */
+    /* font-weight: 600; */
+    color: white;
+    cursor: pointer;
+}
+.container {
+    width: 71%;
+    max-width: 1140px;
+    /* border: 1px solid red; */
+    margin: 0px auto;
+}
+
+header {
+    
+   
+    padding-top: 50px;
+}
+
+nav {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+
+nav .menu {
+    display: flex;
+    list-style-type: none;
+    gap: 51px;
+    align-items: center;
+}
+
+#banner {
+  margin-top: 10px;
+  width: 100%;
+
+ min-height: 674px;
+
+  background : url(assets/hero-bg.png);
+    background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  color: white;
+    display: flex;
+
+    justify-content: center;
+  align-items: center;
+
+  text-align: center;
+}
+
+  .banner-content
+  {
+
+    border: 9px solid red;
+    width:  1360px;
+    height: 379px;
+
+    /* margin: 0px auto  */
+/* height: 60px ; */
+
+
+
+  }
+.banner-round {
+  /* margin-top: 40px; */
+   margin: 0 auto 20px;
+  background-color: white;
+  color:#30B868 ;
+  font-weight: 500;
+  font-style: medium ;
+
+  font-size: 16px;
+  font-weight: 500;
+
+
+  border-radius: 1000px;
+  display: inline-flex;
+
+   padding: 8px 12px;
+  text-align: center;
+
+  Width :229px;
+
+Height:35px;
+text-align: center;
+align-items: center;
+justify-content: center;
+}
+
+.banner-green-header {
+  color: #30B868;
+}
+
+.banner , .banner-content h1 {
+/* width: 770px;
+height: 168; */
+opacity: 90% ;
+
+font-weight: 700;
+font-style: Bold;
+font-size: 72px;
+text-align: center;
+
+/* font-size: 72px;
+  line-height: 84px;
+  font-weight: 700; */
+}
+
+
+.banner-content p {
+  /* margin-top: 10px; */
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+margin-bottom: 10px;
+  font-size: 18px;
+  line-height: 24px;
+  margin: 16px 0;
+}
+
+.two-btn {
+  gap: 10px;
+  display: inline-flex;
+  gap: 20px;
+}
+
+ .two-btn  button {
+font-weight: 400;
+font-size: 16px;
+font-style: semibold ;
+
+}
